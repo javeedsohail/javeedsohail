@@ -6,7 +6,6 @@
 
 <p>
   <a href="https://github.com/javeedsohail"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=javeedsohail&amp;skin=seal-ink-scroll&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=javeedsohail&amp;skin=seal-ink-scroll&amp;k=github&amp;i=0&amp;mode=light" alt="@javeedsohail" height="30"></picture></a>
-  <a href="https://github.com/javeedsohail/map1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=javeedsohail&amp;skin=seal-ink-scroll&amp;k=flagship&amp;i=1&amp;r=map1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=javeedsohail&amp;skin=seal-ink-scroll&amp;k=flagship&amp;i=1&amp;r=map1&amp;mode=light" alt="map1" height="30"></picture></a>
   <a href="https://github.com/javeedsohail?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=javeedsohail&amp;skin=seal-ink-scroll&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=javeedsohail&amp;skin=seal-ink-scroll&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="30"></picture></a>
 </p>
 
@@ -49,14 +48,6 @@ I'm an embedded software engineer in Cedar Rapids, Iowa, with 3+ years of experi
 
 - **M.S. in Computer Science**, Campbellsville University
 - **B.E. in Electronics and Communication Engineering**, Osmania University
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=javeedsohail&amp;skin=seal-ink-scroll&amp;n=1&amp;c=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=javeedsohail&amp;skin=seal-ink-scroll&amp;n=1&amp;c=2&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
-</p>
-
-<p>
-  <a href="https://github.com/javeedsohail/map1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=javeedsohail&amp;skin=seal-ink-scroll&amp;i=0&amp;r=map1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=javeedsohail&amp;skin=seal-ink-scroll&amp;i=0&amp;r=map1&amp;mode=light" alt="map1" width="49%"></picture></a>&nbsp;<a href="https://github.com/javeedsohail/map"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=javeedsohail&amp;skin=seal-ink-scroll&amp;i=1&amp;r=map&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=javeedsohail&amp;skin=seal-ink-scroll&amp;i=1&amp;r=map&amp;mode=light" alt="map" width="49%"></picture></a>
-</p>
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=javeedsohail&amp;skin=seal-ink-scroll&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=javeedsohail&amp;skin=seal-ink-scroll&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
